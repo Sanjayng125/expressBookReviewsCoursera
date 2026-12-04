@@ -1,0 +1,2 @@
+theia@theia-u2414501334:/home/project$ curl http://localhost:8800/isbn/2
+{"author":"Hans Christian Andersen","title":"Fairy tales","reviews":{}}

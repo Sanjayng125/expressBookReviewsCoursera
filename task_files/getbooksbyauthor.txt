@@ -1,0 +1,2 @@
+theia@theia-u2414501334:/home/project$ curl "http://localhost:8800/author/Samuel%20Beckett"
+[{"author":"Samuel Beckett","title":"Molloy, Malone Dies, The Unnamable, the trilogy","reviews":{}}]

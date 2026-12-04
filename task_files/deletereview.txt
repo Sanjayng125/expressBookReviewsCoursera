@@ -1,0 +1,2 @@
+theia@theia-u2414501334:/home/project$ curl -b cookies.txt -X DELETE "http://localhost:8800/customer/auth/review/2"
+{"message":"Review deleted successfully","reviews":{}}

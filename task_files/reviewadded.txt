@@ -1,0 +1,2 @@
+theia@theia-u2414501334:/home/project$ curl -b cookies.txt -X PUT "http://localhost:8800/customer/auth/review/2?review=Great%20Book"
+{"message":"Review added or updated successfully","reviews":{"testuser":"Great Book"}}

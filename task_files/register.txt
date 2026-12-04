@@ -1,0 +1,8 @@
+theia@theia-u2414501334:/home/project$ curl -X POST http://localhost:8800/register \
+  -H "Content-Type: application/json" \
+  -d '{"username":"testuser","password":"123456"}'
+{"message":"Username already exists"}
+theia@theia-u2414501334:/home/project$ curl -X POST http://localhost:8800/register \
+  -H "Content-Type: application/json" \
+  -d '{"username":"testuser2","password":"123456"}'
+{"message":"User successfully registered. Now you can login"}
