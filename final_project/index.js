@@ -22,7 +22,7 @@ app.use("/customer/auth/*", function auth(req, res, next) {
     let token = req.session.authorization.accessToken;
 
     // Verify the access token
-    if (!jwt.verify(token)) {
+    if (!jwt.verify(token, "superStrongSecret")) {
       return res.status(401).json({
         message: "Session expired. Please login!",
       });
